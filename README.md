@@ -6,6 +6,8 @@
 
 | 프로젝트 | 해결하려는 문제 | 주요 기술 |
 | --- | --- | --- |
+| [쿼카툰 · QuokkaToon](https://github.com/leetaeyeon11111/Quokka-Toon) | 여러 플랫폼에 흩어진 웹툰을 통합하고 자연어·취향 기반으로 추천 | React, Spring Boot, MySQL, FastAPI, KoSimCSE, FAISS, Gemini |
+| [AI 모의면접 · 최종 협업 프로젝트](https://github.com/han122400/Hackerton-final) | 면접 답변과 전달 방식을 함께 연습하고 음성·시선·표정 피드백 확인 | FastAPI, JavaScript, Whisper, MediaPipe, OpenCV, Supabase |
 | [셔틀언제와](https://github.com/davidmh0203/busETA) | 셔틀과 노선버스 정보를 한 화면에서 비교 | Flask, MySQL, 공공 API |
 | [Genie2YT Enhanced](https://github.com/davidmh0203/genie2yt-enhanced) | 음악 서비스 이동 시 재생목록을 다시 만드는 작업 | React, TypeScript, Workers, D1, KV |
 | [여유로](https://github.com/davidmh0203/SUBWAY-PREDICT) | 경로와 혼잡 정보를 함께 비교 | React, FastAPI |
