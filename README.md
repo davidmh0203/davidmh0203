@@ -12,6 +12,17 @@
 | [할까말까](https://github.com/davidmh0203/decision-roulette) | 작은 고민의 결정과 회고 기록 | FastAPI, MySQL |
 | [취업·면접 프로젝트](https://github.com/davidmh0203/Hackerton-final) | 공고 탐색부터 면접 연습까지 흐름 연결 | FastAPI, 외부 API, 영상 처리 |
 
+## 새로 정리한 프로젝트
+
+| 프로젝트 | 핵심 내용 |
+| --- | --- |
+| [Tic-Tac-Toe 상태 공간](https://github.com/davidmh0203/tic-tac-toe-state-space) | 다음 수 생성·중복 상태 재사용·그래프 배치 |
+| [Android Java Labs](https://github.com/davidmh0203/android-java-labs) | 계산기 입력 상태·예외 처리·2048 병합 |
+| [Playlist Converter Tool](https://github.com/davidmh0203/playlist-converter-tool) | 곡 검색·수동 매칭·변환 진행 UI |
+| [입대곡 검색기](https://github.com/davidmh0203/army-song-search) | 날짜 기반 음악 검색 API |
+| [Design Pattern Labs](https://github.com/davidmh0203/design-pattern-labs) | Java 싱글턴과 C# SOLID 실습 |
+| [Web Learning Labs](https://github.com/davidmh0203/web-learning-labs) | HTML/CSS·Express·React 상태 실습 |
+
 ## 화면·학습 프로젝트
 
 - [Interview Web](https://github.com/davidmh0203/Interview-Web): 면접 준비 흐름의 정적 웹 프로토타입
